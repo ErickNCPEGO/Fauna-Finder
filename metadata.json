@@ -1,0 +1,7 @@
+{
+  "name": "Fauna Finder Brasil",
+  "description": "An offline-first application to recognize Brazilian animals, assess their danger level, and connect users with wildlife rescue services. Emphasizes human safety and animal protection.",
+  "requestFramePermissions": [
+    "geolocation"
+  ]
+}
